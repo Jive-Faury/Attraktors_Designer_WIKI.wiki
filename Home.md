@@ -10,7 +10,7 @@ It can play with the different equations of strange attractors or others, mix an
     <img width="75%" src="https://github.com/Jive-Faury/Attraktors_Designer_WIKI/blob/main/images/AttraktorDesignerApp.gif">
 </p>
 
-Here the Wiki for the App : https://github.com/Jive-Faury/Attraktor_Designer/wiki/1.-The-Attraktors-Designer-App-Wiki
+Here the Wiki for the App : https://github.com/Jive-Faury/Attraktors_Designer_WIKI/wiki
 
 Attraktor Designer Demo Video : https://youtu.be/ssJUxwtR44o
 
